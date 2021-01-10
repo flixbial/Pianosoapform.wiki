@@ -1,6 +1,6 @@
 Welcome to the Pianosoapform wiki!
 
-This is a form for soapmakers that want to make some special!
+This is a form for soapmakers that want to make something special!
 
 
 This form was desinged to be 3D-printed.
